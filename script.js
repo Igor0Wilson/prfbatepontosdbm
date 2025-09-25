@@ -106,7 +106,7 @@ btnFoto.addEventListener("click", async () => {
 
   // 3️⃣ Preparar dados do formulário para enviar ao Firebase
   const ponto = {
-    divisao: "Speed",
+    divisao: "DBM",
     qra: document.getElementById("qraPonto").value,
     patente: document.getElementById("patentePonto").value,
     veiculo: document.getElementById("outVeiculoPonto").textContent || "",
