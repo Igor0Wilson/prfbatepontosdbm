@@ -20,16 +20,16 @@
         >
           <div class="flex items-center gap-4">
             <img
-              src="assets/logospeed.png"
+              src="assets/speed xt.png"
               alt="PRF Speed"
               class="h-32 w-32 object-contain"
             />
             <div>
               <h1 class="text-2xl font-extrabold text-[#071f4b]">
-                Bate ponto Speed
+                Bate ponto DBM
               </h1>
               <p class="text-sm text-gray-500">
-                Formulário oficial para gerenciamento de ponto Speed
+                Formulário oficial para gerenciamento de ponto DBM
               </p>
             </div>
           </div>
@@ -59,7 +59,18 @@
             <form id="pontoForm" class="space-y-4">
               <!-- QRA e Patente -->
               <div class="grid grid-cols-2 gap-4">
+                <label
+                  for="selectPonto"
+                  class="block text-sm font-medium text-gray-700 mb-1"
+                >
+                  Selecionar ponto ativo
+                </label>
+                <select id="selectPonto" class="input-modern w-full">
+                  <option value="">Escolha seu ponto</option>
+                </select>
                 <div>
+                  <!-- Seleção de pontos ativos -->
+
                   <label
                     for="qraPonto"
                     class="block text-sm font-medium text-gray-700 mb-1"
@@ -100,22 +111,22 @@
                   <button
                     type="button"
                     class="veiculo-btn border-2 border-gray-300 rounded-lg overflow-hidden hover:border-[#FFD200] transition duration-200"
-                    onclick="selecionarVeiculo(this, 'Alstom Martin')"
+                    onclick="selecionarVeiculo(this, 'R1200')"
                   >
                     <img
-                      src="assets/Alstom Martin.png"
-                      alt="Alstom Martin"
+                      src="assets/R1200.png"
+                      alt="R1200"
                       class="w-full h-full object-cover"
                     />
                   </button>
                   <button
                     type="button"
                     class="veiculo-btn border-2 border-gray-300 rounded-lg overflow-hidden hover:border-[#FFD200] transition duration-200"
-                    onclick="selecionarVeiculo(this, 'camaro')"
+                    onclick="selecionarVeiculo(this, 'XT660')"
                   >
                     <img
-                      src="assets/camaro.png"
-                      alt="camaro"
+                      src="assets/XT6600.png"
+                      alt="XT660"
                       class="w-full h-full object-cover"
                     />
                   </button>
@@ -184,7 +195,7 @@
               <div class="flex items-center gap-4 mb-4">
                 <div class="flex items-center gap-2">
                   <img
-                    src="assets/logospeed.png"
+                    src="assets/speed xt.png"
                     alt="Logo Speed"
                     class="h-20 w-20 object-contain"
                   />
@@ -194,7 +205,7 @@
                     class="h-13 w-12 object-contain"
                   />
                 </div>
-                <h3 class="text-xl font-extrabold text-[#071f4b]">PRF Speed</h3>
+                <h3 class="text-xl font-extrabold text-[#071f4b]">PRF DBM</h3>
               </div>
               <div class="text-sm text-gray-800 space-y-2">
                 <p>
